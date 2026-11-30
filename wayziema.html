@@ -1,0 +1,2277 @@
+
+<!DOCTYPE html>
+<html lang="am">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>ዋይዜማ | የመንፈሳዊ ጥበባት ማዕከል</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+<style>
+
+/* =========================
+   GLOBAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:"Noto Sans Ethiopic",sans-serif;
+    background:#faf7ef;
+    color:#182333;
+    line-height:1.8;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button,
+input,
+select,
+textarea{
+    font-family:inherit;
+}
+
+.container{
+    width:min(1180px,calc(100% - 36px));
+    margin:auto;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+
+.top-bar{
+    height:32px;
+    background:#032c59;
+    color:#fff;
+    font-size:9px;
+}
+
+.top-inner{
+    height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+/* =========================
+   NAVBAR
+========================= */
+
+header{
+    position:sticky;
+    top:0;
+    z-index:1000;
+    background:rgba(4,25,48,.96);
+    backdrop-filter:blur(15px);
+    border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.navbar{
+    height:76px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:20px;
+}
+
+.logo{
+    display:flex;
+    align-items:center;
+    gap:10px;
+    color:white;
+}
+
+.logo-icon{
+    width:44px;
+    height:44px;
+    border-radius:13px;
+    display:grid;
+    place-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #f5d66e,
+        #d5a522
+    );
+
+    color:#061a33;
+    font-size:22px;
+    font-weight:900;
+}
+
+.logo-text strong{
+    display:block;
+    font-size:16px;
+}
+
+.logo-text small{
+    display:block;
+    color:#aab9c9;
+    font-size:8px;
+}
+
+.nav-links{
+    display:flex;
+    align-items:center;
+    gap:26px;
+}
+
+.nav-links a{
+    color:#dbe5ef;
+    font-size:10px;
+    transition:.3s;
+}
+
+.nav-links a:hover{
+    color:#f1cd5f;
+}
+
+.nav-btn{
+    background:linear-gradient(
+        135deg,
+        #f4d66e,
+        #d5a522
+    );
+
+    color:#061a33;
+
+    padding:10px 17px;
+    border-radius:30px;
+
+    font-size:10px;
+    font-weight:900;
+
+    box-shadow:0 10px 30px rgba(217,170,44,.2);
+}
+
+.menu-btn{
+    display:none;
+    border:0;
+    background:none;
+    color:white;
+    font-size:25px;
+    cursor:pointer;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:690px;
+    position:relative;
+
+    display:flex;
+    align-items:center;
+
+    overflow:hidden;
+
+    color:white;
+}
+
+.hero-bg{
+    position:absolute;
+    inset:0;
+
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(2,20,40,.95),
+            rgba(5,47,84,.70),
+            rgba(2,20,40,.35)
+        ),
+        url("hero-wayzema.jpg");
+
+    background-size:cover;
+    background-position:center;
+
+    transform:scale(1.04);
+}
+
+.hero-content{
+    position:relative;
+    z-index:2;
+}
+
+.badge{
+    display:inline-block;
+
+    padding:7px 14px;
+
+    border-radius:30px;
+
+    border:1px solid rgba(235,198,79,.5);
+
+    background:rgba(217,170,44,.12);
+
+    color:#f4d66e;
+
+    font-size:9px;
+
+    margin-bottom:20px;
+}
+
+.hero h1{
+    font-size:clamp(40px,6vw,72px);
+
+    line-height:1.25;
+
+    letter-spacing:-2px;
+}
+
+.hero h1 span{
+    color:#f2cf61;
+}
+
+.hero-description{
+    max-width:680px;
+
+    margin:20px 0 30px;
+
+    color:#d4deea;
+
+    font-size:12px;
+}
+
+.hero-buttons{
+    display:flex;
+    gap:12px;
+    flex-wrap:wrap;
+}
+
+.btn-gold{
+    padding:13px 22px;
+
+    border-radius:30px;
+
+    background:linear-gradient(
+        135deg,
+        #f4d66e,
+        #d4a421
+    );
+
+    color:#061a33;
+
+    font-size:10px;
+
+    font-weight:900;
+
+    transition:.3s;
+}
+
+.btn-gold:hover{
+    transform:translateY(-3px);
+    box-shadow:0 15px 35px rgba(217,170,44,.3);
+}
+
+.btn-outline{
+    padding:12px 22px;
+
+    border-radius:30px;
+
+    border:1px solid rgba(255,255,255,.4);
+
+    background:rgba(255,255,255,.05);
+
+    color:white;
+
+    font-size:10px;
+}
+
+.stats{
+    display:flex;
+    gap:35px;
+
+    margin-top:55px;
+}
+
+.stat{
+    border-left:1px solid rgba(255,255,255,.3);
+
+    padding-left:15px;
+}
+
+.stat strong{
+    display:block;
+
+    color:#f4d66e;
+
+    font-size:25px;
+}
+
+.stat span{
+    color:#b9c7d5;
+
+    font-size:8px;
+}
+
+/* =========================
+   WELCOME
+========================= */
+
+.welcome{
+    background:white;
+
+    padding:90px 20px;
+
+    text-align:center;
+}
+
+.welcome small,
+.section-label{
+    color:#d2a426;
+
+    font-size:10px;
+
+    font-weight:900;
+}
+
+.welcome h2{
+    margin-top:8px;
+
+    font-size:clamp(28px,4vw,45px);
+
+    color:#061a33;
+}
+
+.welcome h2 span{
+    color:#d2a426;
+}
+
+.welcome p{
+    max-width:720px;
+
+    margin:15px auto 0;
+
+    color:#687687;
+
+    font-size:11px;
+}
+
+/* =========================
+   SECTIONS
+========================= */
+
+.section{
+    padding:105px 0;
+}
+
+/* =========================
+   ABOUT
+========================= */
+
+.about{
+    background:#faf7ef;
+}
+
+.about-grid{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:70px;
+
+    align-items:center;
+}
+
+.about-image{
+    height:510px;
+
+    position:relative;
+
+    overflow:hidden;
+
+    border-radius:28px;
+
+    background:
+        radial-gradient(
+            circle at 70% 20%,
+            #176db6,
+            #0a3968 42%,
+            #061a33 78%
+        );
+
+    box-shadow:0 25px 70px rgba(6,26,51,.15);
+}
+
+.about-image::after{
+    content:"";
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+        repeating-linear-gradient(
+            45deg,
+            transparent 0 28px,
+            rgba(255,255,255,.03) 29px 30px
+        );
+}
+
+.big-logo{
+    position:absolute;
+
+    left:50%;
+    top:45%;
+
+    transform:translate(-50%,-50%);
+
+    font-size:190px;
+
+    font-weight:900;
+
+    color:rgba(217,170,44,.08);
+}
+
+.image-caption{
+    position:absolute;
+
+    bottom:28px;
+    left:30px;
+
+    z-index:3;
+
+    color:white;
+}
+
+.image-caption strong{
+    display:block;
+
+    font-size:27px;
+}
+
+.image-caption span{
+    color:#b9c9d9;
+
+    font-size:9px;
+}
+
+.experience{
+    position:absolute;
+
+    right:22px;
+    bottom:22px;
+
+    z-index:4;
+
+    background:white;
+
+    padding:14px 18px;
+
+    border-radius:16px;
+
+    display:flex;
+
+    gap:10px;
+
+    align-items:center;
+
+    box-shadow:0 15px 35px rgba(0,0,0,.25);
+}
+
+.experience strong{
+    font-size:30px;
+
+    color:#d2a426;
+}
+
+.experience span{
+    font-size:8px;
+
+    line-height:1.5;
+}
+
+.about-content h2{
+    margin-top:8px;
+
+    color:#061a33;
+
+    font-size:clamp(30px,4vw,45px);
+
+    line-height:1.4;
+}
+
+.about-content h2 span{
+    color:#d2a426;
+}
+
+.about-content p{
+    margin:18px 0;
+
+    color:#687687;
+
+    font-size:11px;
+}
+
+.about-list{
+    list-style:none;
+
+    display:grid;
+
+    gap:10px;
+
+    margin-bottom:20px;
+}
+
+.about-list li{
+    font-size:10px;
+
+    color:#394554;
+}
+
+.about-list li::first-letter{
+    color:#d2a426;
+}
+
+/* =========================
+   COURSES
+========================= */
+
+.courses{
+    background:white;
+}
+
+.section-heading{
+    max-width:700px;
+
+    margin:0 auto 45px;
+
+    text-align:center;
+}
+
+.section-heading h2{
+    color:#061a33;
+
+    font-size:clamp(29px,4vw,45px);
+}
+
+.section-heading h2 span{
+    color:#d2a426;
+}
+
+.section-heading p{
+    margin-top:10px;
+
+    color:#687687;
+
+    font-size:11px;
+}
+
+.course-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:18px;
+}
+
+.course-card{
+    min-height:285px;
+
+    padding:29px;
+
+    border:1px solid #e8e4da;
+
+    border-radius:20px;
+
+    background:white;
+
+    position:relative;
+
+    transition:.35s;
+}
+
+.course-card:hover{
+    transform:translateY(-8px);
+
+    border-color:#d8aa2d;
+
+    box-shadow:0 20px 50px rgba(6,26,51,.12);
+}
+
+.course-number{
+    position:absolute;
+
+    right:18px;
+    top:10px;
+
+    color:rgba(217,170,44,.18);
+
+    font-size:40px;
+
+    font-weight:900;
+}
+
+.course-icon{
+    width:52px;
+    height:52px;
+
+    border-radius:15px;
+
+    display:grid;
+    place-items:center;
+
+    background:rgba(217,170,44,.12);
+
+    color:#d2a426;
+
+    font-size:21px;
+
+    margin-bottom:20px;
+}
+
+.course-card h3{
+    color:#061a33;
+
+    font-size:19px;
+
+    margin-bottom:7px;
+}
+
+.course-card p{
+    color:#687687;
+
+    font-size:10px;
+}
+
+.course-link{
+    display:inline-block;
+
+    margin-top:17px;
+
+    color:#d2a426;
+
+    font-size:9px;
+
+    font-weight:900;
+}
+
+/* Featured card */
+
+.course-card.featured{
+    color:white;
+
+    background:
+        linear-gradient(
+            145deg,
+            #061a33,
+            #0c3d70
+        );
+
+    border:0;
+}
+
+.course-card.featured h3{
+    color:white;
+}
+
+.course-card.featured p{
+    color:#b9c8d7;
+}
+
+/* =========================
+   QUOTE
+========================= */
+
+.quote{
+    padding:100px 20px;
+
+    text-align:center;
+
+    color:white;
+
+    background:
+        linear-gradient(
+            135deg,
+            #061a33,
+            #0d4e8d
+        );
+}
+
+.quote-symbol{
+    font-family:Georgia,serif;
+
+    color:#f4d66e;
+
+    font-size:85px;
+
+    line-height:.5;
+}
+
+.quote h2{
+    font-size:clamp(27px,4vw,46px);
+
+    line-height:1.4;
+}
+
+.quote p{
+    color:#b9c8d7;
+
+    font-size:10px;
+}
+
+/* =========================
+   REGISTER
+========================= */
+
+.register{
+    background:#faf7ef;
+}
+
+.register-box{
+    display:grid;
+
+    grid-template-columns:.8fr 1.2fr;
+
+    background:white;
+
+    border-radius:28px;
+
+    overflow:hidden;
+
+    box-shadow:0 25px 70px rgba(6,26,51,.12);
+}
+
+.register-info{
+    padding:50px 40px;
+
+    color:white;
+
+    background:
+        radial-gradient(
+            circle at top right,
+            rgba(217,170,44,.18),
+            transparent 35%
+        ),
+        linear-gradient(
+            145deg,
+            #061a33,
+            #0d3f73
+        );
+}
+
+.register-info h2{
+    font-size:34px;
+
+    line-height:1.5;
+
+    margin-top:8px;
+}
+
+.register-info h2 span{
+    color:#f1cd5f;
+}
+
+.register-info p{
+    color:#b9c8d7;
+
+    font-size:10px;
+
+    margin:15px 0 28px;
+}
+
+.contact-mini{
+    font-size:10px;
+
+    line-height:2.4;
+}
+
+.register-form{
+    padding:45px;
+}
+
+.form-row{
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+}
+
+.form-group{
+    margin-bottom:15px;
+}
+
+.form-group label{
+    display:block;
+
+    color:#061a33;
+
+    font-size:9px;
+
+    font-weight:900;
+
+    margin-bottom:5px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea{
+    width:100%;
+
+    padding:12px;
+
+    border:1px solid #dfe4e9;
+
+    border-radius:10px;
+
+    background:#fbfcfd;
+
+    outline:none;
+
+    font-size:10px;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus{
+    border-color:#d2a426;
+
+    box-shadow:
+        0 0 0 4px
+        rgba(217,170,44,.1);
+}
+
+.submit{
+    width:100%;
+
+    padding:14px;
+
+    border:0;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    background:
+        linear-gradient(
+            135deg,
+            #f4d66e,
+            #d4a421
+        );
+
+    color:#061a33;
+
+    font-size:10px;
+
+    font-weight:900;
+}
+
+/* =========================
+   CONTACT
+========================= */
+
+.contact{
+    background:white;
+}
+
+.contact-grid{
+    display:grid;
+
+    grid-template-columns:
+        repeat(3,1fr);
+
+    gap:18px;
+}
+
+.contact-card{
+    padding:30px 20px;
+
+    text-align:center;
+
+    border:1px solid #e8e4da;
+
+    border-radius:18px;
+
+    transition:.3s;
+}
+
+.contact-card:hover{
+    transform:translateY(-5px);
+
+    border-color:#d2a426;
+
+    box-shadow:0 18px 45px rgba(6,26,51,.1);
+}
+
+.contact-icon{
+    width:50px;
+    height:50px;
+
+    margin:0 auto 10px;
+
+    display:grid;
+    place-items:center;
+
+    border-radius:15px;
+
+    background:rgba(217,170,44,.12);
+
+    color:#d2a426;
+
+    font-size:20px;
+}
+
+.contact-card small{
+    display:block;
+
+    color:#8b96a2;
+
+    font-size:8px;
+}
+
+.contact-card strong{
+    display:block;
+
+    color:#061a33;
+
+    font-size:11px;
+
+    margin:4px 0;
+}
+
+.contact-card span{
+    color:#d2a426;
+
+    font-size:8px;
+
+    font-weight:900;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer{
+    background:#061a33;
+
+    color:white;
+}
+
+.footer-grid{
+    padding:60px 0;
+
+    display:grid;
+
+    grid-template-columns:
+        1.4fr 1fr 1fr;
+
+    gap:50px;
+}
+
+.footer-title{
+    font-size:11px;
+
+    margin-bottom:13px;
+}
+
+.footer p,
+.footer-link{
+    display:block;
+
+    color:#91a3b5;
+
+    font-size:9px;
+
+    margin:5px 0;
+}
+
+.social{
+    display:flex;
+
+    gap:8px;
+
+    margin-top:15px;
+}
+
+.social a{
+    width:33px;
+    height:33px;
+
+    border-radius:50%;
+
+    border:1px solid rgba(255,255,255,.1);
+
+    display:grid;
+
+    place-items:center;
+
+    transition:.3s;
+}
+
+.social a:hover{
+    background:#d2a426;
+
+    color:#061a33;
+}
+
+.copyright{
+    border-top:1px solid rgba(255,255,255,.08);
+
+    padding:15px;
+
+    text-align:center;
+
+    color:#6f8398;
+
+    font-size:8px;
+}
+
+/* =========================
+   MOBILE
+========================= */
+
+@media(max-width:900px){
+
+    .nav-links{
+        gap:13px;
+    }
+
+    .nav-btn{
+        display:none;
+    }
+
+    .about-grid{
+        gap:35px;
+    }
+
+    .course-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+@media(max-width:720px){
+
+    .top-inner{
+        font-size:7px;
+    }
+
+    .navbar{
+        height:68px;
+    }
+
+    .menu-btn{
+        display:block;
+    }
+
+    .nav-links{
+        display:none;
+
+        position:absolute;
+
+        top:70px;
+
+        left:15px;
+        right:15px;
+
+        flex-direction:column;
+
+        align-items:stretch;
+
+        gap:0;
+
+        padding:12px;
+
+        border-radius:15px;
+
+        background:#061a33;
+    }
+
+    .nav-links.active{
+        display:flex;
+    }
+
+    .nav-links a{
+        padding:11px;
+    }
+
+    .hero{
+        min-height:680px;
+    }
+
+    .hero h1{
+        font-size:37px;
+    }
+
+    .stats{
+        gap:12px;
+    }
+
+    .about-grid{
+        grid-template-columns:1fr;
+    }
+
+    .about-image{
+        height:410px;
+    }
+
+    .course-grid{
+        grid-template-columns:1fr;
+    }
+
+    .register-box{
+        grid-template-columns:1fr;
+    }
+
+    .form-row{
+        grid-template-columns:1fr;
+    }
+
+    .register-form{
+        padding:30px 22px;
+    }
+
+    .register-info{
+        padding:38px 27px;
+    }
+
+    .contact-grid{
+        grid-template-columns:1fr;
+    }
+
+    .footer-grid{
+        grid-template-columns:1fr;
+
+        gap:30px;
+    }
+}
+
+@media(max-width:420px){
+
+    .hero h1{
+        font-size:31px;
+    }
+
+    .hero-buttons{
+        flex-direction:column;
+    }
+
+    .hero-buttons a{
+        text-align:center;
+    }
+
+    .stats{
+        gap:7px;
+    }
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+
+<div class="top-bar">
+
+    <div class="container top-inner">
+
+        <span>☎ +251 918 486 017</span>
+
+        <span>✉ amhasilasienigus@gmail.com</span>
+
+    </div>
+
+</div>
+
+
+<!-- NAVBAR -->
+
+<header>
+
+<div class="container navbar">
+
+    <a href="#home" class="logo">
+
+        <div class="logo-icon">ዋ</div>
+
+        <div class="logo-text">
+
+            <strong>ዋይዜማ</strong>
+
+            <small>የመንፈሳዊ ጥበባት ማዕከል</small>
+
+        </div>
+
+    </a>
+
+
+    <button class="menu-btn" onclick="toggleMenu()">
+
+        ☰
+
+    </button>
+
+
+    <nav class="nav-links" id="navLinks">
+
+        <a href="#home">መነሻ</a>
+
+        <a href="#about">ስለ እኛ</a>
+
+        <a href="#courses">የሥልጠና ዘርፎች</a>
+
+        <a href="#register">ምዝገባ</a>
+
+        <a href="#contact">ያግኙን</a>
+
+    </nav>
+
+
+    <a href="#register" class="nav-btn">
+
+        አሁኑኑ ይመዝገቡ
+
+    </a>
+
+</div>
+
+</header>
+
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+    <div class="hero-bg"></div>
+
+    <div class="container hero-content">
+
+        <span class="badge">
+
+            ✦ የኢትዮጵያ መንፈሳዊ ጥበብ ✦
+
+        </span>
+
+
+        <h1>
+
+            ጥንታዊውን ጥበብ<br>
+
+            <span>ለዘመኑ ትውልድ</span>
+
+        </h1>
+
+
+        <p class="hero-description">
+
+            በገና፣ ግዕዝ፣ ሥነ-ሥዕል፣
+
+            ቅርጻቅርጽ እና ሌሎች
+
+            መንፈሳዊ ጥበባትን
+
+            ከእኛ ጋር ይማሩ።
+
+        </p>
+
+
+        <div class="hero-buttons">
+
+            <a href="#register" class="btn-gold">
+
+                ምዝገባ ይጀምሩ →
+
+            </a>
+
+            <a href="#courses" class="btn-outline">
+
+                የሥልጠና ዘርፎች
+
+            </a>
+
+        </div>
+
+
+        <div class="stats">
+
+            <div class="stat">
+
+                <strong>6+</strong>
+
+                <span>ዓመታት ልምድ</span>
+
+            </div>
+
+            <div class="stat">
+
+                <strong>6</strong>
+
+                <span>የሥልጠና ዘርፎች</span>
+
+            </div>
+
+            <div class="stat">
+
+                <strong>∞</strong>
+
+                <span>የጥበብ ትውልድ</span>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WELCOME -->
+
+<section class="welcome">
+
+<div class="container">
+
+    <span class="section-label">
+
+        እንኳን ወደ ዋይዜማ በደህና መጡ
+
+    </span>
+
+
+    <h2>
+
+        ጥበብን እንጠብቃለን፣
+
+        <span>ትውልድን እናስተምራለን</span>
+
+    </h2>
+
+
+    <p>
+
+        የኢትዮጵያን መንፈሳዊና
+
+        ባህላዊ የጥበብ ቅርሶች
+
+        በመጠበቅ፣ በማስተማር
+
+        እና ለቀጣዩ ትውልድ
+
+        በማስተላለፍ ላይ እንሰራለን።
+
+    </p>
+
+</div>
+
+</section>
+
+
+<!-- ABOUT -->
+
+<section class="section about" id="about">
+
+<div class="container about-grid">
+
+
+    <div class="about-image">
+
+        <div class="big-logo">ዋ</div>
+
+
+        <div class="image-caption">
+
+            <strong>ዋይዜማ</strong>
+
+            <span>
+
+                ጥበብ • ትውልድ • መንፈስ
+
+            </span>
+
+        </div>
+
+
+        <div class="experience">
+
+            <strong>6+</strong>
+
+            <span>
+
+                ዓመታት<br>
+
+                የጥበብ አገልግሎት
+
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <div class="about-content">
+
+        <span class="section-label">
+
+            ስለ ዋይዜማ
+
+        </span>
+
+
+        <h2>
+
+            የጥበብ ማዕከል<br>
+
+            <span>ለቀጣዩ ትውልድ</span>
+
+        </h2>
+
+
+        <p>
+
+            ዋይዜማ የበገናና
+
+            መንፈሳዊ ጥበባት
+
+            ማሠልጠኛ ማዕከል
+
+            ሲሆን የኢትዮጵያን
+
+            መንፈሳዊና ባህላዊ
+
+            ጥበቦች በፍቅር
+
+            ለማስተላለፍ ይሰራል።
+
+        </p>
+
+
+        <ul class="about-list">
+
+            <li>✓ ባህላዊና መንፈሳዊ እሴቶችን መጠበቅ</li>
+
+            <li>✓ በተሞክሮ የተመሰረተ ሥልጠና</li>
+
+            <li>✓ ጥበብን ለቀጣዩ ትውልድ ማስተላለፍ</li>
+
+        </ul>
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- COURSES -->
+
+<section class="section courses" id="courses">
+
+<div class="container">
+
+
+    <div class="section-heading">
+
+        <span class="section-label">
+
+            የሥልጠና ዘርፎች
+
+        </span>
+
+
+        <h2>
+
+            የሚማሩትን
+
+            <span>ጥበብ</span>
+
+            ይምረጡ
+
+        </h2>
+
+
+        <p>
+
+            የሚፈልጉትን
+
+            የጥበብ ዘርፍ
+
+            ይምረጡና
+
+            የጥበብ ጉዞዎን
+
+            ይጀምሩ።
+
+        </p>
+
+    </div>
+
+
+    <div class="course-grid">
+
+
+        <div class="course-card featured">
+
+            <span class="course-number">01</span>
+
+            <div class="course-icon">♬</div>
+
+            <h3>በገና</h3>
+
+            <p>
+
+                የበገናን መሰረታዊ
+
+                እውቀት፣ ዜማና
+
+                መዝሙር ይማሩ።
+
+            </p>
+
+            <a href="#register" class="course-link">
+
+                ይማሩ →
+
+            </a>
+
+        </div>
+
+
+        <div class="course-card">
+
+            <span class="course-number">02</span>
+
+            <div class="course-icon">ግ</div>
+
+            <h3>ግዕዝ</h3>
+
+            <p>
+
+                ጥንታዊውን ቋንቋ፣
+
+                ንባብና ሰዋስው
+
+                ይማሩ።
+
+            </p>
+
+            <a href="#register" class="course-link">
+
+                ይማሩ →
+
+            </a>
+
+        </div>
+
+
+        <div class="course-card">
+
+            <span class="course-number">03</span>
+
+            <div class="course-icon">✦</div>
+
+            <h3>ሥነ-ሥዕል</h3>
+
+            <p>
+
+                የኢትዮጵያ
+
+                መንፈሳዊ ሥዕልና
+
+                ባህላዊ አዶግራፊ።
+
+            </p>
+
+            <a href="#register" class="course-link">
+
+                ይማሩ →
+
+            </a>
+
+        </div>
+
+
+        <div class="course-card">
+
+            <span class="course-number">04</span>
+
+            <div class="course-icon">◇</div>
+
+            <h3>ቅርጻቅርጽ</h3>
+
+            <p>
+
+                በእንጨትና
+
+                በሌሎች ቁሳቁሶች
+
+                የሚሰሩ ጥበቦች።
+
+            </p>
+
+            <a href="#register" class="course-link">
+
+                ይማሩ →
+
+            </a>
+
+        </div>
+
+
+        <div class="course-card">
+
+            <span class="course-number">05</span>
+
+            <div class="course-icon">♪</div>
+
+            <h3>ክራርና መሰንቆ</h3>
+
+            <p>
+
+                ባህላዊ የዜማ
+
+                መሳሪያዎችን
+
+                በተግባር ይማሩ።
+
+            </p>
+
+            <a href="#register" class="course-link">
+
+                ይማሩ →
+
+            </a>
+
+        </div>
+
+
+        <div class="course-card">
+
+            <span class="course-number">06</span>
+
+            <div class="course-icon">✝</div>
+
+            <h3>መንፈሳዊ ትምህርት</h3>
+
+            <p>
+
+                የቤተክርስቲያን
+
+                ሥርዓትና
+
+                መንፈሳዊ እውቀት።
+
+            </p>
+
+            <a href="#register" class="course-link">
+
+                ይማሩ →
+
+            </a>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- QUOTE -->
+
+<section class="quote">
+
+<div class="container">
+
+    <div class="quote-symbol">“</div>
+
+    <h2>
+
+        ጥንታዊውን ጥበብ
+
+        ለዘመኑ ትውልድ
+
+    </h2>
+
+    <p>
+
+        ጥበብን ማስተላለፍ
+
+        ብቻ ሳይሆን
+
+        የጥበብን መንፈስ
+
+        ማስቀጠል ነው።
+
+    </p>
+
+</div>
+
+</section>
+
+
+<!-- REGISTER -->
+
+<section class="section register" id="register">
+
+<div class="container register-box">
+
+
+    <div class="register-info">
+
+        <span class="section-label">
+
+            ምዝገባ
+
+        </span>
+
+
+        <h2>
+
+            የጥበብ ጉዞዎን<br>
+
+            <span>ዛሬ ይጀምሩ</span>
+
+        </h2>
+
+
+        <p>
+
+            የሚፈልጉትን
+
+            የጥበብ ዘርፍ
+
+            ይምረጡና
+
+            የምዝገባ ቅጹን
+
+            ይሙሉ።
+
+        </p>
+
+
+        <div class="contact-mini">
+
+            ☎ +251 918 486 017
+
+            <br>
+
+            ✉ amhasilasienigus@gmail.com
+
+        </div>
+
+    </div>
+
+
+    <form class="register-form" onsubmit="submitForm(event)">
+
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>
+
+                    ሙሉ ስም
+
+                </label>
+
+                <input
+
+                    type="text"
+
+                    id="name"
+
+                    placeholder="ሙሉ ስምዎን ያስገቡ"
+
+                    required
+
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+
+                    ስልክ ቁጥር
+
+                </label>
+
+                <input
+
+                    type="tel"
+
+                    id="phone"
+
+                    placeholder="+251..."
+
+                    required
+
+                >
+
+            </div>
+
+        </div>
+
+
+        <div class="form-row">
+
+            <div class="form-group">
+
+                <label>
+
+                    ኢሜይል
+
+                </label>
+
+                <input
+
+                    type="email"
+
+                    id="email"
+
+                    placeholder="example@gmail.com"
+
+                >
+
+            </div>
+
+
+            <div class="form-group">
+
+                <label>
+
+                    የሚፈልጉት ዘርፍ
+
+                </label>
+
+                <select id="course" required>
+
+                    <option value="">ይምረጡ</option>
+
+                    <option>በገና</option>
+
+                    <option>ግዕዝ</option>
+
+                    <option>ሥነ-ሥዕል</option>
+
+                    <option>ቅርጻቅርጽ</option>
+
+                    <option>ክራርና መሰንቆ</option>
+
+                    <option>መንፈሳዊ ትምህርት</option>
+
+                </select>
+
+            </div>
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label>
+
+                አድራሻ
+
+            </label>
+
+            <input
+
+                type="text"
+
+                id="address"
+
+                placeholder="ከተማ / አድራሻ"
+
+            >
+
+        </div>
+
+
+        <div class="form-group">
+
+            <label>
+
+                መልዕክት
+
+            </label>
+
+            <textarea
+
+                id="message"
+
+                rows="4"
+
+                placeholder="መልዕክትዎን ይጻፉ..."
+
+            ></textarea>
+
+        </div>
+
+
+        <button class="submit" type="submit">
+
+            ምዝገባውን አጠናቅቅ →
+
+        </button>
+
+
+    </form>
+
+</div>
+
+</section>
+
+
+<!-- CONTACT -->
+
+<section class="section contact" id="contact">
+
+<div class="container">
+
+
+    <div class="section-heading">
+
+        <span class="section-label">
+
+            ያግኙን
+
+        </span>
+
+
+        <h2>
+
+            ከዋይዜማ
+
+            <span>ጋር ይገናኙ</span>
+
+        </h2>
+
+    </div>
+
+
+    <div class="contact-grid">
+
+
+        <a
+
+            href="tel:+251918486017"
+
+            class="contact-card"
+
+        >
+
+            <div class="contact-icon">
+
+                ☎
+
+            </div>
+
+            <small>ስልክ</small>
+
+            <strong>
+
+                +251 918 486 017
+
+            </strong>
+
+            <span>
+
+                ይደውሉ →
+
+            </span>
+
+        </a>
+
+
+        <a
+
+            href="mailto:amhasilasienigus@gmail.com"
+
+            class="contact-card"
+
+        >
+
+            <div class="contact-icon">
+
+                ✉
+
+            </div>
+
+            <small>ኢሜይል</small>
+
+            <strong>
+
+                amhasilasienigus@gmail.com
+
+            </strong>
+
+            <span>
+
+                ኢሜይል ይላኩ →
+
+            </span>
+
+        </a>
+
+
+        <div class="contact-card">
+
+            <div class="contact-icon">
+
+                ⌖
+
+            </div>
+
+            <small>አድራሻ</small>
+
+            <strong>
+
+                ኢትዮጵያ
+
+            </strong>
+
+            <span>
+
+                ዋይዜማ ማዕከል
+
+            </span>
+
+        </div>
+
+
+    </div>
+
+</div>
+
+</section>
+
+
+<!-- FOOTER -->
+
+<footer>
+
+<div class="container footer-grid">
+
+
+    <div>
+
+        <a href="#home" class="logo">
+
+            <div class="logo-icon">ዋ</div>
+
+            <div class="logo-text">
+
+                <strong>ዋይዜማ</strong>
+
+                <small>
+
+                    የመንፈሳዊ ጥበባት ማዕከል
+
+                </small>
+
+            </div>
+
+        </a>
+
+
+        <p style="margin-top:15px">
+
+            ጥንታዊውን ጥበብ
+
+            ለዘመኑ ትውልድ።
+
+        </p>
+
+    </div>
+
+
+    <div>
+
+        <h4 class="footer-title">
+
+            ፈጣን አገናኞች
+
+        </h4>
+
+        <a class="footer-link" href="#about">
+
+            ስለ እኛ
+
+        </a>
+
+        <a class="footer-link" href="#courses">
+
+            ሥልጠና
+
+        </a>
+
+        <a class="footer-link" href="#register">
+
+            ምዝገባ
+
+        </a>
+
+        <a class="footer-link" href="#contact">
+
+            ያግኙን
+
+        </a>
+
+    </div>
+
+
+    <div>
+
+        <h4 class="footer-title">
+
+            ያግኙን
+
+        </h4>
+
+        <p>☎ +251 918 486 017</p>
+
+        <p>✉ amhasilasienigus@gmail.com</p>
+
+
+        <div class="social">
+
+            <a href="#">✈</a>
+
+            <a href="#">▶</a>
+
+            <a href="#">f</a>
+
+            <a href="#">♪</a>
+
+        </div>
+
+    </div>
+
+
+</div>
+
+
+<div class="copyright">
+
+    © <span id="year"></span>
+
+    ዋይዜማ —
+
+    መብቱ በሙሉ የተጠበቀ ነው።
+
+</div>
+
+</footer>
+<footer> <center> Design by natnael mesafnt <br>
+email, natnaelmesafnt82@gmail.com<br>
+phone, +251-945-512-655</center></footer>
+
+
+<script>
+
+/* =========================
+   MOBILE MENU
+========================= */
+
+function toggleMenu(){
+
+    document
+        .getElementById("navLinks")
+        .classList
+        .toggle("active");
+
+}
+
+
+/* Close mobile menu */
+
+document
+    .querySelectorAll(".nav-links a")
+    .forEach(function(link){
+
+        link.addEventListener("click",function(){
+
+            document
+                .getElementById("navLinks")
+                .classList
+                .remove("active");
+
+        });
+
+    });
+
+
+/* =========================
+   YEAR
+========================= */
+
+document
+    .getElementById("year")
+    .textContent =
+    new Date().getFullYear();
+
+
+/* =========================
+   REGISTER FORM
+========================= */
+
+function submitForm(event){
+
+    event.preventDefault();
+
+    const name =
+        document.getElementById("name").value;
+
+    const phone =
+        document.getElementById("phone").value;
+
+    const course =
+        document.getElementById("course").value;
+
+
+    if(!name || !phone || !course){
+
+        alert(
+            "እባክዎ አስፈላጊውን መረጃ ይሙሉ።"
+        );
+
+        return;
+
+    }
+
+
+    alert(
+
+        "ምስጋና ይግባዎ! " +
+
+        name +
+
+        "፣ የምዝገባ ጥያቄዎ ተቀብሏል።"
+
+    );
+
+
+    event.target.reset();
+
+}
+
+</script>
+
+</body>
+</html>
